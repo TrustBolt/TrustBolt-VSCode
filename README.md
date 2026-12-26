@@ -6,7 +6,7 @@ TrustBolt is a product of 云件科技 (VCloudWare), operated by 苏州云件信
 
 - Publisher: `vcloudware` (云件科技 / VCloudWare)
 - Extension ID: `vcloudware.trustbolt-vscode`
-- Extension name: `TrustBolt for VS Code`
+- Extension name: `TrustBolt for VS Code (Early Access)`
 - Website: https://trustbolt.cn
 - Company: https://www.vcloudware.com
 - Contact: dev@vcloudware.com
