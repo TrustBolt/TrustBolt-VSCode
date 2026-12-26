@@ -2,7 +2,7 @@
 
 Public documentation and issue tracker for the TrustBolt™ VS Code extension.
 
-TrustBolt is a product of 云件科技 (VCloudWare), operated by 苏州云件信息科技有限公司.
+TrustBolt is a product of 云件科技 (VCloudWare).
 
 - Publisher: `vcloudware` (云件科技 / VCloudWare)
 - Extension ID: `vcloudware.trustbolt`
@@ -12,4 +12,4 @@ TrustBolt is a product of 云件科技 (VCloudWare), operated by 苏州云件信
 - Contact: dev@vcloudware.com
 - License: [TrustBolt Proprietary License](LICENSE)
 
-TrustBolt™ is a trademark of 苏州云件信息科技有限公司. Source code is proprietary and is not published in this repository.
+TrustBolt™ is a trademark of 云件科技 (VCloudWare). Source code is proprietary and is not published in this repository.
